@@ -1,8 +1,8 @@
 # Cheyenne Lucy
 
-**IT Support Engineer | Systems and Network Infrastructure** · Remote (US, Eastern Time)
+**IT Professional | Systems and Network Infrastructure** · Remote (US, Eastern Time)
 
-IT Support Engineer with 7+ years of Tier 1-3 experience resolving network and service incidents in telecom and hospitality environments. I recently earned my Associate of Applied Science in Information Technology from Full Sail University, with hands-on lab experience in Microsoft Azure, Windows Server and Active Directory, Linux, Docker, and Nginx. I am seeking a Support Engineer, Systems Administrator, or Cloud Support role.
+IT Professional with 7+ years of Tier 1-3 experience resolving network and service incidents in telecom and hospitality environments. I recently earned my Associate of Applied Science in Information Technology from Full Sail University, with hands-on lab experience in Microsoft Azure, Windows Server and Active Directory, Linux, Docker, and Nginx. 
 
 ## Core Competencies
 
