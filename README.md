@@ -38,3 +38,4 @@ IT Professional with 7+ years of Tier 1-3 experience resolving network and servi
 ## Contact Information
 
 - Email: [cheyennelucy100@gmail.com]
+- LinkedIn: [www.linkedin.com/in/cheyenne-lucy]
