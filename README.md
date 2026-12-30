@@ -32,8 +32,8 @@ IT Professional with 7+ years of Tier 1-3 experience resolving network and servi
 
 ## Work Experience
 
-- **Technical Support Specialist | Tier 2/3 Network and Escalation Support**, Hotwire Communications (2023-2026)
-- **Technical Support Specialist | Tier 1/2 Broadband and Network Support**, Asurion / AT&T accounts (2019-2023)
+- **Tier 2-3 Technical Support Specialist**, Hotwire Communications (2023-2026)
+- **Tier 1-2 Technical Support Specialist**, Asurion / AT&T accounts (2019-2023)
 
 ## Contact Information
 
